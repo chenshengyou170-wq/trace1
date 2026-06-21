@@ -1,0 +1,61 @@
+# Selected downstream analysis: 9a9e8613b6d7d1b573ba38dba19eec9c3cc460ab00cb49a7e7bfb0d93bac9262
+
+## High-level summary
+
+- Calls: 514,492
+- Unique upstream services: 66
+- Unique interfaces: 77
+- Capture duration: 599.944 s
+- Mean arrival rate: 857.567 calls/s
+- Flow count: 252
+
+## Flow-size skew
+
+- Gini over flow call counts: 0.9337
+- Top 1% flows carry 66.38% of calls
+- Top 10% flows carry 88.51% of calls
+- Flow calls p50/p90/p99: 34.0 / 2653.6 / 10405.9
+
+## Burstiness
+
+- Inter-arrival mean/p50/p90/p99 (ms): 1.166 / 1.000 / 3.000 / 10.000
+- Inter-arrival CV: 1.766
+- 1 ms bins: active=43.7518% cv_calls=2.286 max/mean_calls=74.630
+- 10 ms bins: active=96.6281% cv_calls=0.891 max/mean_calls=9.679
+- 100 ms bins: active=100.0000% cv_calls=0.418 max/mean_calls=3.277
+- 1000 ms bins: active=100.0000% cv_calls=0.190 max/mean_calls=1.941
+
+## Positive RT
+
+- Positive RT samples: 472,196
+- RT mean/p50/p90/p99 (ms): 4.588 / 2.000 / 9.000 / 51.000
+
+## RPC Type Mix
+
+- rpc: 497,757 calls
+- http: 16,735 calls
+
+## Top flows by calls
+
+| rank | um | rpctype | interface | calls |
+| --- | --- | --- | --- | ---: |
+| 1 | 75e56c8fbb9336eb4dd40f5f609d5344203d374d73fd0b8d2bce19f754070f6a | rpc | 7f2e118b0388e346c3062dd70a26228c63ca349cfdb1b9c0f65456bd93f4d1aa | 287437 |
+| 2 |  | rpc | 7f2e118b0388e346c3062dd70a26228c63ca349cfdb1b9c0f65456bd93f4d1aa | 43155 |
+| 3 | 75e56c8fbb9336eb4dd40f5f609d5344203d374d73fd0b8d2bce19f754070f6a | rpc | 603397982129ca7e0132392729db95219f557e3ad46d6874fe0da82038526ebc | 10923 |
+| 4 | 175834ec8169f3bd8afd2382d063d7f4f6815d7c6c88399755cb57b9cad17783 | http | 14e30cd163c732912e048c4c837e15c4e90c062ebb795ab947d57706e2d10dd8 | 9909 |
+| 5 | 614c66b178d3cfe299b11254ecb4321f85beca4b2ccac893363875cc06272d4f | rpc | 603397982129ca7e0132392729db95219f557e3ad46d6874fe0da82038526ebc | 5888 |
+| 6 | 4ab265f54516248ee8873be7d6441912456ce17e84f39918e01ddc4210e56da5 | http | 9aee6b1bcdf617d8e39bb1f2b624c68ea33deb9d48e0364aeaded836d3d00293 | 5174 |
+| 7 | 9a9e8613b6d7d1b573ba38dba19eec9c3cc460ab00cb49a7e7bfb0d93bac9262 | rpc | e7013bac24ddcdba63a1535f928655d6c5413116c2eb229c9e892cfb89fbb35d | 4958 |
+| 8 | 9a9e8613b6d7d1b573ba38dba19eec9c3cc460ab00cb49a7e7bfb0d93bac9262 | rpc | ce82eb827233f54eeb347180700f9929aa7724ec3b1c186d8ab94490400317cb | 4937 |
+| 9 | 9a9e8613b6d7d1b573ba38dba19eec9c3cc460ab00cb49a7e7bfb0d93bac9262 | rpc | ec4512a62a9c38fcfc8649a8780562a297211d168560eb060c198d548c15207e | 4931 |
+| 10 | 9a9e8613b6d7d1b573ba38dba19eec9c3cc460ab00cb49a7e7bfb0d93bac9262 | rpc | 8a1a5de44edec1dd7c29d50c001f104b36da0170d6c71018b314381cc7655060 | 4915 |
+| 11 | 9a9e8613b6d7d1b573ba38dba19eec9c3cc460ab00cb49a7e7bfb0d93bac9262 | rpc | 639437ec0f13ba1545f5c14132a48fb7e40572ed683313f51cc63584f6276c49 | 4913 |
+| 12 | 9a9e8613b6d7d1b573ba38dba19eec9c3cc460ab00cb49a7e7bfb0d93bac9262 | rpc | ceca6a952f2230f21fc79ab220df1db3dd1416ea23c26607a586ee4e4bb67311 | 4908 |
+| 13 | 9a9e8613b6d7d1b573ba38dba19eec9c3cc460ab00cb49a7e7bfb0d93bac9262 | rpc | 2b7d7917ac959c6c1f960c58d2fd2af822433c323eb445e8b113d692a1b364d3 | 4901 |
+| 14 | 9a9e8613b6d7d1b573ba38dba19eec9c3cc460ab00cb49a7e7bfb0d93bac9262 | rpc | ef9ea1ccc990f7ce6c6b2c5b71c78e3762476e0eb90568af4b9c6f01baa807f1 | 4886 |
+| 15 | 9a9e8613b6d7d1b573ba38dba19eec9c3cc460ab00cb49a7e7bfb0d93bac9262 | rpc | 0f207bc757217d9e588111ec790fb9b38a9dd912287003255ca0fe03a61858b4 | 4876 |
+| 16 | 9a9e8613b6d7d1b573ba38dba19eec9c3cc460ab00cb49a7e7bfb0d93bac9262 | rpc | 4fd945666e36e6de6b8a05130a369cc9999875ac9534ef53d06ef9070c95bdd9 | 4870 |
+| 17 | 9a9e8613b6d7d1b573ba38dba19eec9c3cc460ab00cb49a7e7bfb0d93bac9262 | rpc | da3a50d6f7665587da7ed1b3d636ebe2afe3e9d72b4acae083d2460b2434bd94 | 4858 |
+| 18 | 9a9e8613b6d7d1b573ba38dba19eec9c3cc460ab00cb49a7e7bfb0d93bac9262 | rpc | 3dee2f25adb92998e6c030e75e768d909b6c499787c4d5816857e6ea30105114 | 4855 |
+| 19 | 9a9e8613b6d7d1b573ba38dba19eec9c3cc460ab00cb49a7e7bfb0d93bac9262 | rpc | b79bf4085ed08c9c736fd22bc5527a8e4c945353e636313d7da03432718471ed | 4832 |
+| 20 | 9a9e8613b6d7d1b573ba38dba19eec9c3cc460ab00cb49a7e7bfb0d93bac9262 | rpc | 1cacea4b79b268d619f28538ea18d53b112cf789f296580a4dd14bca5389a92e | 4830 |

@@ -1,0 +1,86 @@
+{
+  "burstiness": {
+    "1": {
+      "active_bin_fraction": 0.4375175016334858,
+      "active_bins": 262486,
+      "bin_size_ms": 1,
+      "cv_calls_per_bin": 2.286070895935476,
+      "max_calls_per_bin": 64,
+      "max_over_mean_calls": 74.62976295063868,
+      "mean_calls_per_bin": 0.8575667062259145,
+      "p99_nonzero_calls_per_bin": 15.0,
+      "std_calls_per_bin": 1.9604582884263115,
+      "total_bins": 599944
+    },
+    "10": {
+      "active_bin_fraction": 0.966280523376948,
+      "active_bins": 57972,
+      "bin_size_ms": 10,
+      "cv_calls_per_bin": 0.891146394376455,
+      "max_calls_per_bin": 83,
+      "max_over_mean_calls": 9.678644177168936,
+      "mean_calls_per_bin": 8.575581298441536,
+      "p99_nonzero_calls_per_bin": 37.0,
+      "std_calls_per_bin": 7.642098353788334,
+      "total_bins": 59995
+    },
+    "100": {
+      "active_bin_fraction": 1.0,
+      "active_bins": 6000,
+      "bin_size_ms": 100,
+      "cv_calls_per_bin": 0.4183528639338825,
+      "max_calls_per_bin": 281,
+      "max_over_mean_calls": 3.2770188846473802,
+      "mean_calls_per_bin": 85.74866666666667,
+      "p99_nonzero_calls_per_bin": 190.0,
+      "std_calls_per_bin": 35.873200278511845,
+      "total_bins": 6000
+    },
+    "1000": {
+      "active_bin_fraction": 1.0,
+      "active_bins": 600,
+      "bin_size_ms": 1000,
+      "cv_calls_per_bin": 0.19006518510683976,
+      "max_calls_per_bin": 1664,
+      "max_over_mean_calls": 1.9405549551790893,
+      "mean_calls_per_bin": 857.4866666666667,
+      "p99_nonzero_calls_per_bin": 1246.1699999999998,
+      "std_calls_per_bin": 162.978362026647,
+      "total_bins": 600
+    }
+  },
+  "calls_per_second": 857.5667062259145,
+  "capture_duration_ms": 599944,
+  "flow_count": 252,
+  "flow_size_skew": {
+    "calls_p50": 34.0,
+    "calls_p90": 2653.6,
+    "calls_p99": 10405.86000000001,
+    "gini_calls": 0.9336809840102409,
+    "top_10pct_flow_share_calls": 0.8851196908795472,
+    "top_1pct_flow_share_calls": 0.6637906906229835
+  },
+  "inter_arrival_ms": {
+    "count": 514491,
+    "cv": 1.766134815005563,
+    "mean": 1.1660923125963332,
+    "p50": 1.0,
+    "p90": 3.0,
+    "p99": 10.0
+  },
+  "positive_rt_ms": {
+    "count": 472196,
+    "mean": 4.588492913959458,
+    "p50": 2.0,
+    "p90": 9.0,
+    "p99": 51.0
+  },
+  "rpctype_mix": {
+    "http": 16735,
+    "rpc": 497757
+  },
+  "target_dm": "9a9e8613b6d7d1b573ba38dba19eec9c3cc460ab00cb49a7e7bfb0d93bac9262",
+  "total_calls": 514492,
+  "unique_interfaces": 77,
+  "unique_ums": 66
+}

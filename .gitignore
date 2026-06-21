@@ -1,0 +1,15 @@
+/data/
+/tmp/
+
+/univ1_trace.tgz
+/univ2_trace.tgz
+/univ2_trace.tgz.sample
+/univ2_sample_head.bin
+
+scripts/__pycache__/
+
+results/**/selected_dst.pcap
+results/**/selected_dst_packets.csv.gz
+results/**/selected_dst_udp_schedule.csv
+results/**/selected_dst_flows.csv
+results/**/selected_dm_records.csv.gz

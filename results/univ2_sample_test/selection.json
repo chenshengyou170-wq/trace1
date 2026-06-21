@@ -1,0 +1,7 @@
+{
+  "archive": "/home/abc/pku_trace/univ2_trace.tgz.sample",
+  "selected_dst_ip": "244.157.82.139",
+  "selection_reason": "largest UDP-dominant destination",
+  "total_packets": 11771265,
+  "total_wire_bytes": 800057415
+}

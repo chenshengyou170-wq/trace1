@@ -1,0 +1,9 @@
+{
+  "inputs": [
+    "data/alibaba_ms2021/shard0/MSCallGraph_0.csv",
+    "data/alibaba_ms2021/shard1/MSCallGraph_1.csv"
+  ],
+  "selected_dm": "9a9e8613b6d7d1b573ba38dba19eec9c3cc460ab00cb49a7e7bfb0d93bac9262",
+  "selection_reason": "user-specified downstream",
+  "total_rows": 11542405
+}
